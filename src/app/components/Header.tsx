@@ -1,5 +1,6 @@
 // components/Header.tsx
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Header() {
     return (
@@ -13,9 +14,9 @@ export default function Header() {
                     priority
                 />
             </div>
-            <button className="bg-white text-black text-sm font-semibold px-5 py-2 rounded-full shadow">
+            <Link href="/privacy" className="bg-white text-black text-sm font-semibold px-5 py-2 rounded-full shadow">
                 Just buy the bottle...
-            </button>
+            </Link>
         </header>
     );
 }
